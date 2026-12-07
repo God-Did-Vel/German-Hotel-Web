@@ -1,5 +1,7 @@
 # Luxury Hotel Management System
 
+<img src="https://res.cloudinary.com/duweg8kpv/image/upload/v1796665389/Screenshot_929_vm3ztd.png" alt="Home page" width="800">
+
 A production-grade, modern luxury hotel management system featuring a stunning and elegant visual design with dynamic animations. This project consists of a full-stack architecture with a Next.js frontend and an Express/MongoDB backend.
 
 ## Features
